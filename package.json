@@ -1,0 +1,12 @@
+{
+  "name": "marigold-test",
+  "version": "1.0.0",
+  "description": "JS tests for groupObjectsByKey function",
+  "main": "src/main/resources/js/groupObjectsByKey.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
